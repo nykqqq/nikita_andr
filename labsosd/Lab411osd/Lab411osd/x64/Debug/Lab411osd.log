@@ -1,0 +1,7 @@
+﻿  Lab411osd.cpp
+C:\Users\Nikita\source\repos\Lab411osd\Lab411osd\Lab411osd.cpp(13,11): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\Nikita\source\repos\Lab411osd\Lab411osd\Lab411osd.cpp(30,11): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\Nikita\source\repos\Lab411osd\Lab411osd\Lab411osd.cpp(44,11): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\Nikita\source\repos\Lab411osd\Lab411osd\Lab411osd.cpp(55,11): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\Nikita\source\repos\Lab411osd\Lab411osd\Lab411osd.cpp(111,11): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+  Lab411osd.vcxproj -> C:\Users\Nikita\source\repos\Lab411osd\x64\Debug\Lab411osd.exe
